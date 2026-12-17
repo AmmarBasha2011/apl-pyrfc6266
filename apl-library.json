@@ -1,0 +1,20 @@
+{
+  "name": "pyrfc6266",
+  "package": "pyrfc6266",
+  "version": "1.0.0",
+  "title": "مكتبة pyrfc6266 للغة APL",
+  "description": "مكتبة pyrfc6266 للغة APL. كلمات عربية للغة APL تلف حزمة pyrfc6266.",
+  "entry": "pyrfc6266_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyrfc6266"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyrfc6266"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyrfc6266"
+}
