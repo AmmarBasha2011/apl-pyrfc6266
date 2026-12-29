@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة pyrfc6266 للغة APL
 
 مكتبة pyrfc6266 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyrfc6266`.
